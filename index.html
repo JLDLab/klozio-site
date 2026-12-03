@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="fr" data-static="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0F1530">
+<meta name="color-scheme" content="dark">
+<title>KLOZIO</title>
+<link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="public/brand/klozio_z_nuit.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="description" content="Jeu mobile de simulation de vente B2B">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="KLOZIO">
+<meta property="og:title" content="KLOZIO">
+<meta property="og:description" content="Deviens le commercial que tu aurais voulu avoir en face.">
+<meta property="og:url" content="https://klozio.app/">
+<meta property="og:image" content="https://klozio.app/public/brand/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="KLOZIO">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style id="tokens">:root{--bg:#0F1530;--bg-glow-1:rgba(47,91,255,0.5);--bg-glow-2:rgba(255,179,65,0.22);--bg-glow-2-m:rgba(255,179,65,0.28);--night-fg:#F4F1EA;--night-muted:#A7ABBF;--night-faint:#8B90A8;--glass:rgba(255,255,255,0.06);--glass-line:rgba(255,255,255,0.10);--glass-strong:rgba(255,255,255,0.35);--chip-on:rgba(255,255,255,0.16);--mid-glass:rgba(255,179,65,0.16);--mid-glass-line:rgba(255,179,65,0.35);--deck:#DDE3FF;--surface:#FFFFFF;--surface-ink:#14172B;--surface-muted:#5C6180;--surface-faint:#6B7090;--surface-line:rgba(20,23,43,0.12);--cell-mid:#EEF0F6;--accent:#2F5BFF;--accent-ink:#FFFFFF;--accent-soft:#EDF1FF;--accent-soft-ink:#1F3FBF;--accent-link:#7FA0FF;--good:#2F5BFF;--mid:#FFB341;--mid-soft:#FFF5E3;--bad:#FF6B4A;--bad-soft:#FFE0D6;--bad-ink:#B8321A;--hot:#FF6B4A;--cold:#7FA0FF;--delta-up:#EDF1FF;--delta-down:#FFE0D6;--sig:var(--accent);--stage-p:var(--accent);--stage-q:var(--accent);--stage-pr:var(--accent);--stage-n:var(--accent);--stage-c:var(--accent);--skill-ink:var(--accent-ink);--r-xs:4px;--r-s:7px;--r-m:8px;--r-ml:10px;--r-l:12px;--r-xl:14px;--r-2xl:16px;--r-3xl:20px;--r-pill:999px;--r-round:50%;--shadow-card:0 30px 60px rgba(5,7,20,0.45), 0 0 0 1px rgba(255,255,255,0.06);--shadow-opt:0 1px 2px rgba(20,23,43,0.08);--shadow-senior:0 0 0 4px rgba(47,91,255,0.12);--shadow-cta:0 14px 34px rgba(47,91,255,0.45);--shadow-marker:0 1px 3px rgba(5,7,20,0.5);--shadow-float:0 6px 20px rgba(5,7,20,0.4);--ease:cubic-bezier(0.32, 0.72, 0, 1);--ease-splash-out:cubic-bezier(.22,1,.36,1);--ease-splash-inout:cubic-bezier(.65,0,.35,1);--ease-splash-pop:cubic-bezier(.34,1.4,.64,1);--dur-switch:150ms;--dur-toast:200ms;--dur-boot:250ms;--fg:var(--night-fg);--muted:var(--night-muted);--faint:var(--night-faint);--line:var(--glass-line);--line-strong:var(--night-fg);--on-fg:var(--bg);--surface-2:var(--glass);--link:var(--accent-link);--bad-bg:var(--bad);--bad-on:var(--surface-ink);--ground:var(--bg);--night:radial-gradient(520px 420px at 10% -10%,var(--bg-glow-1),transparent 70%) fixed,radial-gradient(420px 360px at 110% 95%,var(--bg-glow-2-m),transparent 70%) fixed,var(--bg);color-scheme:dark}@media (min-width:1024px){:root{--night:radial-gradient(900px 600px at 0% -10%,var(--bg-glow-1),transparent 70%) fixed,radial-gradient(700px 500px at 100% 100%,var(--bg-glow-2),transparent 70%) fixed,var(--bg)}}:is(.card,.opt,.dg-opt,.deal-card,.dk-card,.switch,.code-input,.toast,.seg.now,.dk-chip){--fg:var(--surface-ink);--muted:var(--surface-muted);--faint:var(--surface-faint);--line:var(--surface-line);--line-strong:var(--surface-muted);--on-fg:var(--surface);--surface-2:var(--cell-mid);--link:var(--accent);--bad-bg:var(--bad-soft);--bad-on:var(--bad-ink);--ground:var(--surface);color:var(--fg)}:root{--tap:48px;--cta:56px}</style>
+<link rel="stylesheet" href="src/ui/fonts.css">
+<link rel="stylesheet" href="src/ui/app.css">
+<link rel="preload" href="i18n/fr.json" as="fetch" crossorigin>
+<link rel="modulepreload" href="src/main.js">
+<link rel="modulepreload" href="src/config.js">
+<link rel="modulepreload" href="src/content/editions/index.js">
+<link rel="modulepreload" href="src/content/texts.js">
+<link rel="modulepreload" href="src/core/price.js">
+<link rel="modulepreload" href="src/core/lang.js">
+<link rel="modulepreload" href="src/core/save.js">
+<link rel="modulepreload" href="src/core/router.js">
+<link rel="modulepreload" href="src/ui/theme.js">
+<link rel="modulepreload" href="src/ui/tokens.js">
+<link rel="modulepreload" href="src/ui/splash.js">
+<link rel="modulepreload" href="src/game/daily.js">
+<link rel="modulepreload" href="src/core/rng.js">
+<link rel="modulepreload" href="src/ui/dom.js">
+<link rel="modulepreload" href="src/ui/screens/home.js">
+<link rel="modulepreload" href="src/ui/screens/campaign.js">
+<link rel="modulepreload" href="src/content/contact.js">
+<link rel="modulepreload" href="src/ui/icons.js">
+<link rel="modulepreload" href="src/ui/illustrations.js">
+<link rel="modulepreload" href="src/game/campaign.js">
+<link rel="modulepreload" href="src/ui/screens/first-visit.js">
+<link rel="modulepreload" href="src/ui/screens/home-desktop.js">
+<link rel="modulepreload" href="src/game/progress.js">
+<link rel="modulepreload" href="src/game/duel.js">
+<link rel="modulepreload" href="src/game/deal.js">
+<link rel="modulepreload" href="src/access/client.js">
+<link rel="modulepreload" href="src/ui/desktop.js">
+<link rel="modulepreload" href="src/access/team.js">
+<link rel="modulepreload" href="src/ui/screens/team.js">
+<link rel="modulepreload" href="src/ui/screens/hero-home.js">
+<link rel="modulepreload" href="src/content/hero.js">
+<link rel="modulepreload" href="src/ui/hero.js">
+<link rel="modulepreload" href="src/ui/feel.js">
+<link rel="modulepreload" href="src/core/play.js">
+<link rel="modulepreload" href="src/audio/sound.js">
+<link rel="modulepreload" href="src/ui/toast.js">
+<link rel="modulepreload" href="src/measure/beacon.js">
+<link rel="modulepreload" href="src/content/editions/ae/edition.js">
+<link rel="modulepreload" href="src/content/editions/ae/texts.js">
+<!-- M22 : html.js (le héros de l'accueil ne s'anime qu'avec JavaScript). Écran de démarrage (html.boot-on) : seulement
+     si le premier écran publié (héros statique, data-static, écrit par npm run dist) n'est pas celui que le jeu va
+     dessiner : visite suivante, autre édition ou autre langue, lien profond, ou pas de héros statique (développement).
+     Même choix de langue que src/core/lang.js pickLang. Retiré par src/main.js (au moins config.splash.bootMinMs, ou
+     jusqu'au chargement). Sans script : pas d'écran de démarrage, le héros statique se lit tel quel. -->
+<script>(function(d){d.classList.add('js');var ok=false;try{var s=d.getAttribute('data-static'),q=new URLSearchParams(location.search),L=['fr','en'],
+g=function(k){return JSON.parse(localStorage.getItem(k)||'null')},p=g('klozio.prefs.v1')||{},c=function(l){return L.indexOf(l)>=0?l:null},
+l=c(d.getAttribute('data-lang'))||c(q.get('lang'))||c(p.lang)||c(q.get('from'))||(/^en/i.test(navigator.language||'')?'en':'fr'),
+e=p.edition||'ae',v=g('klozio.'+e+'.save.v1');ok=!!s&&s===l&&e==='ae'&&!(v&&v.deals&&v.deals.length)&&!g('klozio.save.v1')&&!g('klozio.sales.v1')
+&&!q.has('deal')&&!q.has('defi')&&!q.has('code')}catch(x){}if(!ok)d.classList.add('boot-on')})(document.documentElement)</script>
+<style>.boot{position:fixed;inset:0;z-index:15;display:none;place-items:center;background:var(--night,#0F1530);transition:opacity .25s}
+.boot-on .boot{display:grid}.boot img{width:72vw;max-width:440px;height:auto}.boot.out{opacity:0;pointer-events:none}</style>
+</head>
+<body>
+<div class="boot" id="boot" aria-hidden="true"><img src="public/brand/klozio_wordmark_nuit.svg" alt="" width="475" height="156"></div>
+<main class="app static" id="app"><div class="home-first"><header class="home-head"><div class="home-logo"><img src="public/brand/klozio_wordmark_nuit.svg" alt="KLOZIO" width="475" height="156"></img></div><nav class="home-nav" aria-label="Plus"><a class="home-nav-deals" href="#campagne">Les 200 deals</a><a class="home-nav-team" href="equipe/">Pour ton équipe</a><a class="home-nav-offers" href="offres/">Offres</a></nav><div class="home-tools"><span class="streak-slot"></span><a class="home-offers-pill" href="offres/"><span>Offres</span></a><div class="lang-switch" role="group" aria-label="Langue"><button class="ghost" type="button" lang="fr" data-lang="fr" aria-pressed="true" title="Français">FR</button><button class="ghost" type="button" lang="en" data-lang="en" aria-pressed="false" title="English">EN</button></div></div></header><div class="home-hero"><div class="home-copy"><h1 class="home-title">Tu signes ou tu perds.</h1><p class="home-sub">Un deal réel. Cinq décisions. Le verdict tout de suite.</p></div><div class="hero-deck"><section class="card hero" aria-label="Une décision du jeu" data-hero="no-show"><div class="hero-top"><span class="hero-head">Le no-show · 85 k€ · Étape 1/5</span><span class="hero-temp"><span class="sr-only">Température du deal</span><b class="mono hero-num">40</b><span class="delta up hero-delta" aria-hidden="true"></span></span></div><p class="hero-ctx">Elle a accepté un rendez-vous pris par votre SDR. Vous ne l'avez jamais eue en direct.</p><h2 class="hero-ask" id="hero-ask">Que faites-vous avant le rendez-vous ?</h2><div class="opts hero-opts" role="group" aria-labelledby="hero-ask"><button class="opt hero-opt" type="button" data-i="0"><span class="num">1</span><span class="txt">Vous préparez la démo à partir des notes du SDR, qui semblent complètes et bien détaillées.</span></button><button class="opt hero-opt" type="button" data-i="1"><span class="num">2</span><span class="txt">Vous lui écrivez vous-même, avec une question sur un lancement récent, pour créer un lien.</span></button><button class="opt hero-opt" type="button" data-i="2"><span class="num">3</span><span class="txt">Vous attendez le rendez-vous : elle a accepté l'invitation dans son agenda, c'est acquis.</span></button></div><div class="hero-verdict" aria-live="polite"></div><p class="hero-note">Exemple · deal gratuit · touche une option pour jouer</p></section></div><div class="home-act"><button class="cta hero-play" type="button">Jouer le deal du jour</button><p class="home-meta">9 deals gratuits · 3 min · sans compte</p><a class="home-all-line" href="offres/">Tout KLOZIO · 200 situations · 99 €</a><p class="home-cred">200 situations concrètes, écrites par un VP Sales, 20 ans de terrain.</p><div class="home-status"></div></div></div><aside class="home-banner"><div><span class="home-banner-kicker">Head of Sales ?</span><b>Vois où ton équipe décroche</b></div><a class="home-banner-link" href="equipe/">Voir<span class="sr-only"> · KLOZIO Team</span></a></aside></div></main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
