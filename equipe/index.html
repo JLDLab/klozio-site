@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>KLOZIO Team · le tableau du manager</title>
+<meta name="description" content="Un deal par jour pour tes commerciaux, 3 minutes. Un tableau pour toi, qui dit quoi travailler lundi.">
+<meta name="theme-color" content="#0F1530">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="canonical" href="https://klozio.app/equipe/">
+<link rel="alternate" hreflang="fr" href="https://klozio.app/equipe/">
+<link rel="alternate" hreflang="en" href="https://klozio.app/en/team/">
+<link rel="preload" href="../assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/ibm-plex-mono-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+<!-- Généré par scripts/equipe.js (npm run dist) depuis src/config.js (offers), config/catalog.json et i18n/fr.json. -->
+<style>
+/* polices du jeu (src/ui/fonts.css), préchargées ; « optional » : jamais de décalage au chargement (CLS) */
+@font-face{font-family:"Outfit";font-weight:800;font-display:optional;src:url("../assets/fonts/outfit-latin.woff2") format("woff2")}
+@font-face{font-family:"Inter";font-weight:400 700;font-display:optional;src:url("../assets/fonts/inter-latin.woff2") format("woff2")}
+@font-face{font-family:"IBM Plex Mono";font-weight:500;font-display:optional;src:url("../assets/fonts/ibm-plex-mono-500-latin.woff2") format("woff2")}
+:root{--bg:#0F1530;--fg:#F4F1EA;--muted:#A7ABBF;--glass:rgba(255,255,255,0.06);--glass-line:rgba(255,255,255,0.10);--glass-strong:rgba(255,255,255,0.35);
+  --card:#FFFFFF;--ink:#14172B;--ink-muted:#5C6180;--ink-faint:#6B7090;--ink-line:rgba(20,23,43,0.12);
+  --accent:#2F5BFF;--accent-ink:#FFFFFF;--accent-soft:#EDF1FF;--link:#7FA0FF;--mid:#FFB341;--cell-mid:#EEF0F6;--bad-soft:#FFE0D6;--bad-ink:#B8321A;
+  --shadow-card:0 30px 60px rgba(5,7,20,0.45), 0 0 0 1px rgba(255,255,255,0.06);--shadow-cta:0 14px 34px rgba(47,91,255,0.45);--r-s:7px;--r-ml:10px;--r-l:12px;--r-xl:14px;--r-2xl:16px;--r-3xl:20px;--ease:cubic-bezier(0.32, 0.72, 0, 1);
+  --display:"Outfit",ui-sans-serif,system-ui,sans-serif;--body:"Inter",ui-sans-serif,system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;color-scheme:dark}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scrollbar-gutter:stable}
+body{margin:0;min-height:100vh;background:radial-gradient(520px 420px at 10% -10%,rgba(47,91,255,0.5),transparent 70%) fixed,radial-gradient(420px 360px at 110% 95%,rgba(255,179,65,0.28),transparent 70%) fixed,#0F1530;color:var(--fg);font:400 15px/1.45 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-right,0px)) 0 max(20px,env(safe-area-inset-left,0px))}
+h1,h2{font-family:var(--display);font-weight:800;margin:0;letter-spacing:-.015em;text-wrap:balance}
+p,ol{margin:0}
+a{color:var(--link)}
+a:focus-visible{outline:3px solid var(--link);outline-offset:3px;border-radius:4px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:8px}
+.top img{display:block;width:auto;height:49px;margin:-20.7px -6px -1.6px -7.2px}
+.snav{display:flex;align-items:center;gap:8px;margin-left:auto}.snav a,.snav button{position:relative;-webkit-tap-highlight-color:transparent}.snav :is(a,button)::before{content:"";position:absolute;inset:-2px -1px}.snav :is(a,button):focus-visible{outline:3px solid #7FA0FF;outline-offset:2px}.snav-deals{min-height:44px;align-items:center;padding:0 6px;color:#F4F1EA;font:700 14px/1 var(--body);text-decoration:none;white-space:nowrap}.snav-deals:hover{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}.snav-team{height:40px;border-radius:999px;display:inline-flex;align-items:center;gap:8px;white-space:nowrap;text-decoration:none;font:700 14px/1 var(--body);padding:0 16px 0 14px;color:#F4F1EA;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.10);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}.snav-team:hover{background:rgba(255,255,255,0.16);border-color:rgba(255,255,255,0.35)}.snav-dot{flex:none;width:8px;height:8px;border-radius:50%;background:#FFB341}.snav-offers{height:40px;border-radius:999px;display:inline-flex;align-items:center;gap:8px;white-space:nowrap;text-decoration:none;font:700 14px/1 var(--body);padding:0 16px;color:#FFFFFF;background:#2F5BFF;border:0}.snav-offers:hover{background:color-mix(in srgb,#2F5BFF 86%,#000)}.snav-offers[aria-current],.snav-team[aria-current],.snav-code[aria-current]{box-shadow:0 0 0 2px #7FA0FF}.snav-deals,.snav-team{display:none}.snav-code{height:40px;border-radius:999px;display:inline-flex;align-items:center;gap:8px;white-space:nowrap;text-decoration:none;font:700 14px/1 var(--body);justify-content:center;width:40px;padding:0;color:#F4F1EA;background:none;border:1.5px solid rgba(255,255,255,0.35)}.snav-code:hover{background:rgba(255,255,255,0.16)}.snav-code svg{flex:none;width:18px;height:18px}.snav-code .snav-label{display:none}.snav-lang{height:40px;display:inline-flex;align-items:stretch;padding:0;border-radius:999px;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.10)}.snav-lang :is(a,button,span){min-width:44px;display:inline-flex;align-items:center;justify-content:center;margin:0;padding:3px;border:0;border-radius:999px;background:none;background-clip:content-box;color:#A7ABBF;font:700 12px/1 var(--body);letter-spacing:.08em;text-decoration:none}.snav-lang :is(a,button):hover{color:#F4F1EA}.snav-lang :is([aria-pressed="true"],[aria-current]){background-color:#FFFFFF;color:#14172B;cursor:default}@media (max-width:899px){.snav-lang{background:none;border:0}.snav-lang :is([aria-pressed="true"],[aria-current]){display:none}.snav-lang :is(a,button){color:#F4F1EA}}@media (min-width:900px){.snav{gap:12px}.snav-deals,.snav-team{display:inline-flex}.snav-deals{margin-right:6px}.snav-code{width:auto;padding:0 16px 0 13px}.snav-code .snav-label{display:inline}}
+.kicker{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mid)}
+.hero{display:grid;grid-template-areas:"copy" "board" "kpis";gap:20px;padding-top:18px}
+.copy{grid-area:copy;display:flex;flex-direction:column;gap:10px}
+.copy h1{font-size:30px;line-height:1.08}
+.copy .sub{font-size:15px;color:var(--muted)}
+.copy .cta{display:none}
+.board{grid-area:board;background:var(--card);color:var(--ink);border-radius:var(--r-2xl);box-shadow:var(--shadow-card);padding:14px 12px 12px}
+.board-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:8px}
+.board h2{font:700 13px/1.3 var(--body);letter-spacing:0}.board .long{display:none}
+.ex{font-size:12px;color:var(--ink-faint);white-space:nowrap}
+table{width:100%;table-layout:fixed;border-collapse:separate;border-spacing:4px}
+thead th{font:600 12px/1.2 var(--body);color:var(--ink-faint);text-align:center;padding:0 0 2px}
+thead td{width:68px}
+tbody th{font:600 12px/1.2 var(--body);text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+td{padding:0;text-align:center}
+.nm,.pc{display:none}
+.c{position:relative;display:block;padding:7px 0;border-radius:6px;font:500 12px/1 var(--mono);font-variant-numeric:tabular-nums}
+.hi{background:var(--accent);color:var(--accent-ink)}.mid{background:var(--cell-mid);color:var(--ink)}.lo{background:var(--bad-soft);color:var(--bad-ink)}
+.was{position:absolute;inset:0;opacity:0}
+.read{margin-top:10px;padding:10px 12px;background:var(--accent-soft);border-radius:var(--r-ml);font-size:13px;line-height:1.4}.read b{font-weight:700}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:8px;font-size:12px;color:var(--ink-muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px}.legend i{width:12px;height:12px;border-radius:3px;display:inline-block}.legend i.mid{border:1px solid var(--ink-line)}
+.kpis{grid-area:kpis;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.kpis b{display:block;font:500 22px/1.15 var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+.kpis span{display:block;margin-top:3px;font-size:12px;line-height:1.3;color:var(--muted)}
+.more{display:grid;gap:22px;padding-top:26px}
+.more h2{font-size:20px}
+.more ol{margin-top:10px;padding-left:22px;display:flex;flex-direction:column;gap:6px;font-size:14px;line-height:1.5}
+.side{display:flex;flex-direction:column;gap:22px}
+.live{background:var(--glass);border:1px solid var(--glass-line);border-radius:var(--r-2xl);padding:16px 16px 14px;display:flex;flex-direction:column;gap:6px}
+.live p{font-size:16px;font-weight:700;line-height:1.3}
+.live .price{font:500 15px/1.3 var(--mono);color:var(--mid);font-weight:500;font-variant-numeric:tabular-nums}
+.author{display:flex;align-items:center;gap:14px;font-size:13px;line-height:1.4}.author b{display:block;font-size:15px;color:var(--fg)}
+.author img{flex:none;width:72px;height:72px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 3px var(--glass-line)}
+.foot{margin-top:28px;background:var(--glass);border-top:1px solid var(--glass-line)}
+.foot .wrap{display:flex;flex-direction:column;gap:10px;padding-top:20px;padding-bottom:24px}
+.remind{font-size:16px;font-weight:700}
+.acts{display:flex;flex-direction:column;gap:10px}
+.talk-wrap{position:relative;display:flex;flex-direction:column;gap:6px;min-width:0}
+.btn.talk{gap:10px;background:var(--mid);color:var(--ink);border:0;box-shadow:none;font-weight:700}
+.btn.talk svg{flex:none}
+.copied{font-size:12.5px;line-height:1.3;color:var(--fg);text-align:center}.copied:empty{display:none}
+.mail-line{margin:0;font-size:12.5px;color:var(--muted);user-select:all}
+.mail-menu{position:absolute;left:0;z-index:20;min-width:max(100%,232px);display:flex;flex-direction:column;padding:6px;background:var(--card);color:var(--ink);
+  border-radius:var(--r-l);box-shadow:var(--shadow-card);animation:mail-menu-in 140ms var(--ease)}
+.mail-menu a,.mail-menu button{display:flex;align-items:center;min-height:44px;padding:0 14px;border:0;border-radius:8px;background:none;color:var(--ink);
+  font:500 15px/1.2 var(--body);text-align:left;text-decoration:none;cursor:pointer;white-space:nowrap}
+.mail-menu a:hover,.mail-menu button:hover,.mail-menu :focus-visible{background:var(--ink-line)}
+.mail-menu :focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.mail-menu [target]::after{content:"↗";margin-left:auto;padding-left:16px;color:var(--ink-muted)}
+@keyframes mail-menu-in{from{opacity:0}}
+@media (prefers-reduced-motion:reduce){.mail-menu{animation:none}}
+.cta{display:flex;flex-direction:column;gap:8px}.foot .mail-line{text-align:center}
+.btn{display:flex;align-items:center;justify-content:center;min-height:50px;padding:0 20px;border-radius:var(--r-xl);font:700 16px/1.2 var(--body);text-decoration:none;text-align:center}
+.btn.primary{min-height:54px;background:var(--accent);color:var(--accent-ink);box-shadow:var(--shadow-cta);font-size:17px}
+.btn.ghost{border:1.5px solid var(--glass-strong);color:var(--fg);font-weight:500;font-size:15px}
+.note{font-size:12px;color:var(--muted);text-align:center}
+.legal{font-size:13px;color:var(--muted);text-align:center}.legal a{display:inline-flex;align-items:center;min-height:44px}
+/* Ordinateur : animation du tableau (6 s), opacity seulement ; effets réduits : rien ne bouge */
+@keyframes eq-out{from{opacity:1}to{opacity:0}}
+.w{position:relative}
+@media (min-width:900px){
+  body{background:radial-gradient(900px 600px at 0% -10%,rgba(47,91,255,0.5),transparent 70%) fixed,radial-gradient(700px 500px at 100% 100%,rgba(255,179,65,0.22),transparent 70%) fixed,#0F1530;font-size:16px}
+  .wrap{padding:0 32px}
+  .top{padding-top:22px}.top img{height:64.1px;margin:-27.1px -7.8px -2.1px -9.4px}
+  .hero{grid-template-columns:minmax(0,1fr) minmax(0,520px);grid-template-areas:"copy board" "kpis board";column-gap:48px;row-gap:28px;padding-top:56px;align-items:start}
+  .copy{gap:16px}.copy h1{font-size:50px;line-height:1.02;letter-spacing:-.025em}.copy .sub{font-size:18px;max-width:480px}
+  .copy .cta{display:flex;margin-top:6px}.copy .acts{display:flex;flex-direction:row;flex-wrap:wrap;gap:14px}
+  .copy .btn{padding:0 22px}
+  .kpis{gap:16px;padding-top:22px;border-top:1px solid var(--glass-line)}
+  .kpis b{font-size:26px}.kpis span{font-size:13px}
+  .board{border-radius:var(--r-3xl);padding:20px 20px 16px}
+  .board h2{font-size:14px}.board .long{display:inline}.ex{font-size:12px}
+  table{border-spacing:5px}thead td{width:62px}
+  thead th{font-size:12px;letter-spacing:-.01em;white-space:nowrap}.ab{display:none}.nm{display:inline}
+  tbody th{font-size:13px}
+  .c{padding:9px 0;border-radius:var(--r-s);font-size:13px}.pc{display:inline}
+  .read{margin-top:14px;padding:12px 14px;border-radius:var(--r-l);font-size:14px;line-height:1.45}
+  .legend{margin-top:10px;gap:16px}
+  .more{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;padding-top:64px;align-items:start}
+  .more h2{font-size:28px}.more ol{margin-top:14px;padding-left:24px;font-size:16px;gap:8px}
+  .side{gap:18px}.live{border-radius:18px;padding:22px 22px 20px;gap:8px}.live p{font-size:19px}.live .price{font-size:17px}
+  .author{gap:14px;font-size:14.5px;line-height:1.45}.author img{width:96px;height:96px}.author b{font-size:16px}
+  .foot{margin-top:64px}
+  .foot .wrap{flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 24px;padding-top:26px;padding-bottom:26px}
+  .remind{font-size:18px;font-weight:600}
+  .foot .acts{flex-direction:row;gap:12px}
+  .note,.legal{flex-basis:100%;text-align:left}.foot .mail-line{text-align:left}
+  .board.play .was{animation:eq-out 300ms var(--ease) 1500ms both}
+  /* la phrase s'écrit : un cache de la couleur du fond s'efface sur chaque mot ; le texte, lui, reste opaque (contraste) */
+  .board.play .w::after{content:"";position:absolute;inset:-2px -3px;background:var(--accent-soft);animation:eq-out 200ms var(--ease) calc(2100ms + var(--i) * 140ms) both}
+}
+@media (prefers-reduced-motion:reduce){.board.play .was,.board.play .w::after{animation:none;opacity:0}}
+</style>
+</head>
+<body>
+<header class="wrap top">
+  <a href="../"><img src="../public/brand/klozio_wordmark_nuit.svg" alt="KLOZIO" width="149" height="49"></a>
+  <nav class="snav" aria-label="KLOZIO"><a class="snav-deals" href="../#campagne">Les 200 deals</a><a class="snav-team" href="../equipe/" aria-current="page"><span class="snav-dot" aria-hidden="true"></span>Pour ton équipe</a><a class="snav-offers" href="../offres/">Offres</a><a class="snav-code" href="../?code=" aria-label="J'ai un code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="8" cy="16" r="4.5"></circle><path d="M11.2 12.8 21 3M17 7l2.5 2.5M19.5 4.5l2 2"></path></svg><span class="snav-label">J'ai un code</span></a><div class="snav-lang" role="group" aria-label="Langue"><span lang="fr" aria-current="true" title="Français">FR</span><a href="../en/team/" lang="en" hreflang="en" title="English">EN</a></div></nav>
+</header>
+<main class="wrap">
+  <div class="hero">
+    <div class="copy">
+      <p class="kicker">KLOZIO Team · pour les Head of Sales</p>
+      <h1>Tu vois où chacun décroche. Étape par étape.</h1>
+      <p class="sub">Un deal par jour pour tes commerciaux, 3 minutes sur leur téléphone. Un tableau pour toi, qui dit quoi travailler lundi.</p>
+      <div class="cta"><div class="acts"><span class="talk-wrap"><a class="btn talk contact mail-pick" data-offer="team" href="mailto:jordan@jldlabs.com?subject=KLOZIO%20Team%20%C2%B7%2010%20si%C3%A8ges&amp;body=Bonjour%2C%20je%20m'int%C3%A9resse%20%C3%A0%20KLOZIO%20Team%20pour%20mon%20%C3%A9quipe.%0D%0ANombre%20de%20commerciaux%20et%20date%20de%20d%C3%A9marrage%20souhait%C3%A9e%20%3A%20" data-gmail="https://mail.google.com/mail/?view=cm&amp;to=jordan@jldlabs.com&amp;su=KLOZIO%20Team%20%C2%B7%2010%20si%C3%A8ges&amp;body=Bonjour%2C%20je%20m'int%C3%A9resse%20%C3%A0%20KLOZIO%20Team%20pour%20mon%20%C3%A9quipe.%0D%0ANombre%20de%20commerciaux%20et%20date%20de%20d%C3%A9marrage%20souhait%C3%A9e%20%3A%20" data-outlook="https://outlook.office.com/mail/deeplink/compose?to=jordan@jldlabs.com&amp;subject=KLOZIO%20Team%20%C2%B7%2010%20si%C3%A8ges&amp;body=Bonjour%2C%20je%20m'int%C3%A9resse%20%C3%A0%20KLOZIO%20Team%20pour%20mon%20%C3%A9quipe.%0D%0ANombre%20de%20commerciaux%20et%20date%20de%20d%C3%A9marrage%20souhait%C3%A9e%20%3A%20"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Parler à Jordan</span></a><span class="copied" role="status"></span></span><span class="talk-wrap"><a class="btn ghost contact mail-pick" data-offer="team" href="mailto:jordan@jldlabs.com?subject=KLOZIO%20Team%20%C2%B7%20essai%203%20si%C3%A8ges&amp;body=Bonjour%2C%20je%20voudrais%20essayer%20KLOZIO%20Team%20avec%203%20commerciaux%20pendant%2014%20jours.%0D%0AMon%20entreprise%20et%20la%20taille%20de%20l'%C3%A9quipe%20%3A%20" data-gmail="https://mail.google.com/mail/?view=cm&amp;to=jordan@jldlabs.com&amp;su=KLOZIO%20Team%20%C2%B7%20essai%203%20si%C3%A8ges&amp;body=Bonjour%2C%20je%20voudrais%20essayer%20KLOZIO%20Team%20avec%203%20commerciaux%20pendant%2014%20jours.%0D%0AMon%20entreprise%20et%20la%20taille%20de%20l'%C3%A9quipe%20%3A%20" data-outlook="https://outlook.office.com/mail/deeplink/compose?to=jordan@jldlabs.com&amp;subject=KLOZIO%20Team%20%C2%B7%20essai%203%20si%C3%A8ges&amp;body=Bonjour%2C%20je%20voudrais%20essayer%20KLOZIO%20Team%20avec%203%20commerciaux%20pendant%2014%20jours.%0D%0AMon%20entreprise%20et%20la%20taille%20de%20l'%C3%A9quipe%20%3A%20">Essayer avec 3 commerciaux</a><span class="copied" role="status"></span></span></div><p class="mail-line">jordan@jldlabs.com</p></div>
+    </div>
+    <section class="board" aria-labelledby="board-title">
+      <div class="board-head"><h2 id="board-title">Ton équipe · 4 semaines<span class="long"> · réflexes seniors par étape</span></h2><span class="ex">Exemple · données fictives</span></div>
+      <table>
+        <caption class="sr">Exemple de tableau du manager, données fictives : part de réflexes seniors par joueur et par étape.</caption>
+        <thead><tr><td></td><th scope="col"><span class="ab" aria-hidden="true">P</span><span class="nm">Prospection</span></th><th scope="col"><span class="ab" aria-hidden="true">Q</span><span class="nm">Qualification</span></th><th scope="col"><span class="ab" aria-hidden="true">Pr</span><span class="nm">Présentation</span></th><th scope="col"><span class="ab" aria-hidden="true">N</span><span class="nm">Négociation</span></th><th scope="col"><span class="ab" aria-hidden="true">C</span><span class="nm">Closing</span></th></tr></thead>
+        <tbody>
+        <tr><th scope="row">Camille</th><td><span class="c hi">85<span class="pc"> %</span></span></td><td><span class="c hi">80<span class="pc"> %</span></span></td><td><span class="c hi">75<span class="pc"> %</span></span></td><td><span class="c hi">72<span class="pc"> %</span></span></td><td><span class="c hi">70<span class="pc"> %</span></span></td></tr>
+        <tr><th scope="row">Mehdi</th><td><span class="c hi">80<span class="pc"> %</span></span></td><td><span class="c hi">72<span class="pc"> %</span></span></td><td><span class="c mid">60<span class="pc"> %</span></span></td><td><span class="c mid">48<span class="pc"> %</span></span></td><td><span class="c mid">66<span class="pc"> %</span></span></td></tr>
+        <tr><th scope="row">Sarah</th><td><span class="c hi">76<span class="pc"> %</span></span></td><td><span class="c hi">70<span class="pc"> %</span></span></td><td><span class="c mid">58<span class="pc"> %</span></span></td><td><span class="c lo">40<span class="pc"> %</span></span></td><td><span class="c mid">52<span class="pc"> %</span></span></td></tr>
+        <tr><th scope="row">Thomas</th><td><span class="c hi">72<span class="pc"> %</span></span></td><td><span class="c mid">64<span class="pc"> %</span></span></td><td><span class="c mid">55<span class="pc"> %</span></span></td><td><span class="c hi">72<span class="pc"> %</span><span class="was c lo" aria-hidden="true">30<span class="pc"> %</span></span></span></td><td><span class="c mid">50<span class="pc"> %</span></span></td></tr>
+        <tr><th scope="row">Inès</th><td><span class="c hi">70<span class="pc"> %</span></span></td><td><span class="c mid">58<span class="pc"> %</span></span></td><td><span class="c mid">50<span class="pc"> %</span></span></td><td><span class="c lo">38<span class="pc"> %</span></span></td><td><span class="c mid">46<span class="pc"> %</span></span></td></tr>
+        <tr><th scope="row">Lucas</th><td><span class="c mid">62<span class="pc"> %</span></span></td><td><span class="c mid">52<span class="pc"> %</span></span></td><td><span class="c mid">47<span class="pc"> %</span></span></td><td><span class="c lo">28<span class="pc"> %</span></span></td><td><span class="c lo">44<span class="pc"> %</span></span></td></tr>
+        </tbody>
+      </table>
+      <p class="read"><b>Lecture :</b> <span class="w" style="--i:0">l'équipe</span> <span class="w" style="--i:1">tient</span> <span class="w" style="--i:2">l'étape</span> <span class="w" style="--i:3">prospection</span> <span class="w" style="--i:4">(74 %)</span> <span class="w" style="--i:5">et</span> <span class="w" style="--i:6">casse</span> <span class="w" style="--i:7">à</span> <span class="w" style="--i:8">l'étape</span> <span class="w" style="--i:9">négociation</span> <span class="w" style="--i:10">(50 %)</span> <span class="w" style="--i:11">;</span> <span class="w" style="--i:12">3</span> <span class="w" style="--i:13">joueurs</span> <span class="w" style="--i:14">sur</span> <span class="w" style="--i:15">6</span> <span class="w" style="--i:16">y</span> <span class="w" style="--i:17">sont</span> <span class="w" style="--i:18">sous</span> <span class="w" style="--i:19">45 %.</span></p>
+      <p class="legend"><span><i class="hi"></i>≥ 70 % réflexes seniors</span><span><i class="mid"></i>45–69 %</span><span><i class="lo"></i>&lt; 45 %, à travailler</span></p>
+    </section>
+    <div class="kpis">
+      <p><b>1 200 €</b><span>par an, 10 sièges, tout KLOZIO. +90 € le siège</span></p>
+      <p><b>3 min</b><span>par deal, un par jour, sans compte</span></p>
+      <p><b>200</b><span>situations réelles : AE, Head of Sales, SDR</span></p>
+    </div>
+  </div>
+  <div class="more">
+    <section>
+      <h2>La première semaine</h2>
+      <ol><li>Tu reçois deux codes dans l'heure : un pour l'équipe, un pour toi. Paiement par carte ou sur facture.</li><li>Chacun joue son premier deal, 3 minutes, sans compte, sur son téléphone.</li><li>Vendredi, le tableau te dit l'étape où ça casse, par personne.</li><li>Lundi, tu ouvres la réunion avec le deal de la semaine, et tout le monde a joué le même.</li></ol>
+    </section>
+    <div class="side">
+      <section class="live" aria-label="KLOZIO Live">
+        <p class="kicker">KLOZIO Live · demi-journée</p>
+        <p>Six deals joués en équipe, débrief animé par Jordan. Team 10 sièges inclus un an.</p>
+        <p class="price">2 400 € · jusqu'à 12 personnes</p>
+      </section>
+      <div class="author"><img src="../public/brand/jordan-480.webp" alt="Jordan Delitte" width="96" height="96" loading="lazy" decoding="async"><p><b>Jordan Delitte</b>VP Sales, 20 ans de vente B2B, plus de 100 commerciaux coachés. Chaque situation du jeu est vécue.</p></div>
+    </div>
+  </div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p class="remind">10 sièges, un an, 1 200 €. Le tableau dès la première semaine.</p>
+    <div class="cta"><div class="acts"><span class="talk-wrap"><a class="btn talk contact mail-pick" data-offer="team" href="mailto:jordan@jldlabs.com?subject=KLOZIO%20Team%20%C2%B7%2010%20si%C3%A8ges&amp;body=Bonjour%2C%20je%20m'int%C3%A9resse%20%C3%A0%20KLOZIO%20Team%20pour%20mon%20%C3%A9quipe.%0D%0ANombre%20de%20commerciaux%20et%20date%20de%20d%C3%A9marrage%20souhait%C3%A9e%20%3A%20" data-gmail="https://mail.google.com/mail/?view=cm&amp;to=jordan@jldlabs.com&amp;su=KLOZIO%20Team%20%C2%B7%2010%20si%C3%A8ges&amp;body=Bonjour%2C%20je%20m'int%C3%A9resse%20%C3%A0%20KLOZIO%20Team%20pour%20mon%20%C3%A9quipe.%0D%0ANombre%20de%20commerciaux%20et%20date%20de%20d%C3%A9marrage%20souhait%C3%A9e%20%3A%20" data-outlook="https://outlook.office.com/mail/deeplink/compose?to=jordan@jldlabs.com&amp;subject=KLOZIO%20Team%20%C2%B7%2010%20si%C3%A8ges&amp;body=Bonjour%2C%20je%20m'int%C3%A9resse%20%C3%A0%20KLOZIO%20Team%20pour%20mon%20%C3%A9quipe.%0D%0ANombre%20de%20commerciaux%20et%20date%20de%20d%C3%A9marrage%20souhait%C3%A9e%20%3A%20"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Parler à Jordan</span></a><span class="copied" role="status"></span></span><span class="talk-wrap"><a class="btn ghost contact mail-pick" data-offer="team" href="mailto:jordan@jldlabs.com?subject=KLOZIO%20Team%20%C2%B7%20essai%203%20si%C3%A8ges&amp;body=Bonjour%2C%20je%20voudrais%20essayer%20KLOZIO%20Team%20avec%203%20commerciaux%20pendant%2014%20jours.%0D%0AMon%20entreprise%20et%20la%20taille%20de%20l'%C3%A9quipe%20%3A%20" data-gmail="https://mail.google.com/mail/?view=cm&amp;to=jordan@jldlabs.com&amp;su=KLOZIO%20Team%20%C2%B7%20essai%203%20si%C3%A8ges&amp;body=Bonjour%2C%20je%20voudrais%20essayer%20KLOZIO%20Team%20avec%203%20commerciaux%20pendant%2014%20jours.%0D%0AMon%20entreprise%20et%20la%20taille%20de%20l'%C3%A9quipe%20%3A%20" data-outlook="https://outlook.office.com/mail/deeplink/compose?to=jordan@jldlabs.com&amp;subject=KLOZIO%20Team%20%C2%B7%20essai%203%20si%C3%A8ges&amp;body=Bonjour%2C%20je%20voudrais%20essayer%20KLOZIO%20Team%20avec%203%20commerciaux%20pendant%2014%20jours.%0D%0AMon%20entreprise%20et%20la%20taille%20de%20l'%C3%A9quipe%20%3A%20">Essayer avec 3 commerciaux, 14 jours, gratuit</a><span class="copied" role="status"></span></span></div><p class="mail-line">jordan@jldlabs.com</p></div>
+    <p class="note">Paiement par carte ou sur facture. Un prix ne bouge pas avant 90 jours.</p>
+    <p class="legal"><a href="../confidentialite/">Confidentialité</a> · <a href="../cgv/">CGV</a></p>
+  </div>
+</footer>
+<script>
+// contact_click (l'offre seulement, sur le site publié) ; tableau animé une fois visible, ordinateur seulement, 3 fois au
+// plus ; effets réduits : rien.
+document.querySelectorAll('a.contact').forEach((a) => a.addEventListener('click', () => {
+  if (!["jldlab.github.io","klozio.app"].includes(location.hostname) || !navigator.sendBeacon) return;
+  try { navigator.sendBeacon("https://klozio-stats.jldlabs.workers.dev/e", JSON.stringify({ e: 'contact_click', o: a.dataset.offer, l: document.documentElement.lang })); } catch {}
+}));
+// M23 contact : menu « Gmail · Outlook · Application mail · Copier l'adresse » ancré au bouton ; clavier : Entrée ou
+// Espace ouvre, ↑ ↓ Début Fin se déplacent, Échap ferme et rend le focus au bouton, Tab ferme.
+(() => {
+  const ADDR = "jordan@jldlabs.com";
+  const L = {"aria":"Écrire à Jordan avec","gmail":"Gmail","outlook":"Outlook","app":"Application mail","copy":"Copier l'adresse","copied":"adresse copiée"};
+  let open = null;
+  const close = (focus) => {
+    if (!open) return;
+    const { a, menu } = open;
+    open = null;
+    menu.remove();
+    a.setAttribute('aria-expanded', 'false');
+    if (focus) a.focus();
+  };
+  document.querySelectorAll('a.mail-pick').forEach((a, n) => {
+    a.setAttribute('aria-haspopup', 'menu');
+    a.setAttribute('aria-expanded', 'false');
+    const out = a.parentNode.querySelector('.copied');
+    let timer = 0;
+    const show = () => {
+      if (open && open.a === a) { close(true); return; }
+      close(false);
+      const menu = document.createElement('div');
+      menu.className = 'mail-menu';
+      menu.id = 'mail-menu-' + n;
+      menu.setAttribute('role', 'menu');
+      menu.setAttribute('aria-label', L.aria);
+      const item = (tag, label, attrs) => {
+        const el = document.createElement(tag);
+        el.setAttribute('role', 'menuitem');
+        el.tabIndex = -1;
+        el.textContent = label;
+        for (const k of Object.keys(attrs)) el.setAttribute(k, attrs[k]);
+        menu.append(el);
+        return el;
+      };
+      item('a', L.gmail, { href: a.dataset.gmail, target: '_blank', rel: 'noopener noreferrer' });
+      item('a', L.outlook, { href: a.dataset.outlook, target: '_blank', rel: 'noopener noreferrer' });
+      item('a', L.app, { href: a.getAttribute('href') });
+      item('button', L.copy, { type: 'button' }).addEventListener('click', () => {
+        close(true);
+        if (!out || !navigator.clipboard) return;
+        navigator.clipboard.writeText(ADDR).then(() => {
+          out.textContent = ADDR + ' · ' + L.copied;
+          clearTimeout(timer);
+          timer = setTimeout(() => { out.textContent = ''; }, 4000);
+        }, () => {});
+      });
+      menu.addEventListener('click', (ev) => { if (ev.target.closest('a')) close(false); });
+      menu.addEventListener('keydown', (ev) => {
+        const items = [...menu.children];
+        const i = items.indexOf(document.activeElement);
+        const to = { ArrowDown: (i + 1) % items.length, ArrowUp: (i - 1 + items.length) % items.length, Home: 0, End: items.length - 1 }[ev.key];
+        if (to !== undefined) { ev.preventDefault(); items[to].focus(); } else if (ev.key === 'Escape') { ev.preventDefault(); close(true); } else if (ev.key === 'Tab') close(false);
+      });
+      menu.style.top = (a.offsetTop + a.offsetHeight + 6) + 'px';
+      a.after(menu);
+      a.setAttribute('aria-controls', menu.id);
+      a.setAttribute('aria-expanded', 'true');
+      open = { a, menu };
+      if (menu.getBoundingClientRect().right > document.documentElement.clientWidth - 8) { menu.style.left = 'auto'; menu.style.right = '0'; }
+      if (menu.scrollIntoView) menu.scrollIntoView({ block: 'nearest' });
+      menu.firstChild.focus();
+    };
+    a.addEventListener('click', (ev) => { ev.preventDefault(); show(); });
+    a.addEventListener('keydown', (ev) => { if (ev.key === ' ' || (ev.key === 'ArrowDown' && !open)) { ev.preventDefault(); show(); } });
+  });
+  document.addEventListener('click', (ev) => { if (open && !open.menu.contains(ev.target) && !open.a.contains(ev.target)) close(false); });
+  document.addEventListener('keydown', (ev) => { if (ev.key === 'Escape' && open) close(true); });
+})();
+const board = document.querySelector('.board');
+if (board && 'IntersectionObserver' in window && matchMedia('(min-width: 900px) and (prefers-reduced-motion: no-preference)').matches) {
+  let plays = 0;
+  new IntersectionObserver(([en]) => {
+    if (!en.isIntersecting || plays >= 3) return;
+    plays += 1;
+    board.classList.remove('play');
+    void board.offsetWidth;
+    board.classList.add('play');
+  }, { threshold: 0.6 }).observe(board);
+}
+</script>
+</body>
+</html>
